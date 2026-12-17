@@ -1,2 +1,2 @@
 # c-programming
-# https://c-projectbymayank.netlify.app/
+# https://c-programmingbymayank.netlify.app
